@@ -1,0 +1,39 @@
+{
+  "name": "cord2",
+  "version": "1.0.0",
+  "description": "Bot de Discord para gestionar cuenta y carrito de Microsoft Store (Fortnite Crew).",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "deploy": "ts-node src/deploy-commands.ts",
+    "deploy:global": "ts-node src/deploy-commands.ts --global",
+    "postinstall": "node ./node_modules/playwright/cli.js install chromium",
+    "playwright:install": "node ./node_modules/playwright/cli.js install chromium",
+    "cookies:import": "ts-node src/import-cookies.ts import",
+    "cookies:export": "ts-node src/import-cookies.ts export",
+    "buy:console": "ts-node src/buy_console.ts"
+  },
+  "keywords": [
+    "discord",
+    "microsoft-store",
+    "fortnite-crew",
+    "typescript"
+  ],
+  "author": "owell",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.66.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/uuid": "^9.0.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
